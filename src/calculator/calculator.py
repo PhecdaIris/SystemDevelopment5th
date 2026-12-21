@@ -88,3 +88,22 @@ class Calculator:
         if b == 0:
             raise ValueError("Cannot divide by zero")
         return a / b
+
+    def modulo(self, a, b):
+        """Return remainder of a divided by b.
+
+        Args:
+            a: Dividend
+            b: Divisor
+
+        Returns:
+            Remainder of a divided by b
+
+        Raises:
+            InvalidInputException: If any input is outside valid range
+            ValueError: If b is zero
+        """
+        self._validate_input(a, b)
+        if b == 0:
+            raise ValueError("Cannot modulo by zero")
+        return a % b
