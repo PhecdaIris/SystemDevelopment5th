@@ -104,4 +104,6 @@ class Calculator:
             ValueError: If b is zero
         """
         self._validate_input(a, b)
+        if b == 0:
+            raise ValueError("Cannot modulo by zero")
         return a % b
